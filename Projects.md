@@ -10,7 +10,7 @@ title: Projects
 
 ## On going
 
-1. T57-23R. Grupo de Referencia DGA. Películas y Partículas Nanoestructuradas. Grupos de investigación reconocidos por la Administración de la Comunidad de Aragón para el periodo 2023-2025. Research Team.
+1. E52_26R. Grupo de Referencia DGA. HYMAT(HYIBRID MATERIALS AND THEIR STRUCTURATION). Grupos de investigación reconocidos por la Administración de la Comunidad de Aragón para el periodo 2026-2028. Research Team.
 
 2. PID2025-171561OB-I00. A Self-Regulated Integrated PhOtobattery Based on FuLly ChEmical FunctionaL LaYers (SOLELY). Proyectos de I+D+i Generación de Conocimiento - AEI. Research Team.
 
