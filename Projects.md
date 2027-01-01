@@ -10,9 +10,9 @@ title: Projects
 
 ## On going
 
-1. E52-26R. Grupo de Referencia DGA. HYMAT (Hybrid Materials and their Structuration). Grupos de investigación reconocidos por la Administración de la Comunidad de Aragón para el periodo 2026-2028. Research Team.
+1. E52-26R. Grupo de Referencia DGA. HYMAT ([Hybrid Materials and their Structuration](https://hymat.unizar.es)). Grupos de investigación reconocidos por la Administración de la Comunidad de Aragón para el periodo 2026-2028. Research Team.
 
-2. PID2025-171561OB-I00. A Self-Regulated Integrated PhOtobattery Based on FuLly ChEmical FunctionaL LaYers (SOLELY). Proyectos de I+D+i Generación de Conocimiento - AEI. Research Team.
+2. PID2025-171561OB-I00. A Self-Regulated Integrated PhOtobattery Based on FuLly ChEmical FunctionaL LaYers (SOLELY). Proyectos de I+D+i Generación de Conocimiento - AEI. Principal Investigator.
 
 3. CPP2024-011460. Fabricación aditiva de celdas fotovoltaicas en cerámica (HELIACER). Proyectos Colaboración Público-Privada - AEI. Principal Investigator.
 
